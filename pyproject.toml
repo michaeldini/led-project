@@ -1,0 +1,11 @@
+[project]
+name = "led-project"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "adafruit-circuitpython-dht>=4.0.10",
+    "gpiozero>=2.0.1",
+    "lgpio>=0.2.2.0",
+]
